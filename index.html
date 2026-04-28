@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❤️Dharmendra ❤️ Manasi Wedding</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Particles Container -->
+    <div id="particles"></div>
+
+    <!-- Background Music with Autoplay -->
+    <audio id="bg-music" preload="auto" loop>
+        <source src="Tumtum.mpeg" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <!-- Navigation/Controls -->
+    <button id="music-btn"><i class="fas fa-music"></i></button>
+
+
+
+    <!-- Surprise Popup -->
+    <div id="surprise-popup" class="popup-overlay">
+        <div class="popup-content">
+            <button class="close-btn" id="close-popup"><i class="fas fa-times"></i></button>
+            <h2>Surprise! 💖</h2>
+            <p>This beautiful website is a surprise gift made with love for you!</p>
+            <button class="btn gold-btn" id="send-wishes-btn">Send Blessings</button>
+        </div>
+    </div>
+
+    <!-- Lightbox for Gallery -->
+    <div id="lightbox" class="lightbox-overlay">
+        <button class="close-lightbox" id="close-lightbox"><i class="fas fa-times"></i></button>
+        <button class="lightbox-nav prev" id="prev-lightbox"><i class="fas fa-chevron-left"></i></button>
+        <img id="lightbox-img" src="" alt="Gallery Image">
+        <button class="lightbox-nav next" id="next-lightbox"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <!-- MD Logo -->
+        <img id="logo" src="logo.jpg" alt="MD Logo">
+
+        <div class="hero-bg"></div>
+        <div class="hero-overlay">
+            <div class="hero-content fade-in">
+                <div class="badge">Save the Date</div>
+                <h1 class="names glow-text">Dharmendra <span>❤️</span> Manasi</h1>
+                <p class="invite-text subtext">Together with their families, joyfully invite you to celebrate their
+                    wedding</p>
+                <p class="date">10 May 2026 | Sunday</p>
+
+                <div class="countdown" id="countdown">
+                    <div class="time-box">
+                        <span id="days">00</span>
+                        <p>Days</p>
+                    </div>
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <p>Hours</p>
+                    </div>
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+
+                        <p>Minutes</p>
+                    </div>
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <p>Seconds</p>
+                    </div>
+                </div>
+                <a href="#story" class="btn gold-btn" style="margin-top: 20px;">Our Story
+                    <i class="fas fa-arrow-down" style="margin-left: 8px;"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Our Story Section -->
+    <section class="story section-padding dark-bg" id="story">
+        <div class="container fade-in">
+            <h2 class="section-title text-white">Our Story</h2>
+            <div class="story-timeline">
+
+                <div class="story-item">
+                    <div class="story-icon"><i class="fas fa-star"></i></div>
+                    <div class="story-content card glass-effect">
+                        <h3 class="gold-text">First Meeting 💫</h3>
+                        <p>A serendipitous encounter that blossomed into a beautiful friendship. Two souls destined to
+                            cross paths.</p>
+                    </div>
+                </div>
+
+                <div class="story-item">
+                    <div class="story-icon"><i class="fas fa-heart"></i></div>
+                    <div class="story-content card glass-effect">
+                        <h3 class="gold-text">Falling in Love ❤️</h3>
+                        <p>Countless memories, shared dreams, and a bond growing stronger every day. A beautiful journey
+                            of love.</p>
+                    </div>
+                </div>
+
+                <div class="story-item">
+                    <div class="story-icon"><i class="fas fa-ring"></i></div>
+                    <div class="story-content card glass-effect">
+                        <h3 class="gold-text">Forever Begins 💍</h3>
+                        <p>With blessings from our families, we decided to tie the knot and step into a new chapter
+                            together.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Details Section -->
+    <section class="events section-padding" id="events">
+        <div class="container fade-in">
+            <h2 class="section-title">Wedding Events</h2>
+            <div class="timeline">
+
+                <!-- Ritual 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-om"></i></div>
+                    <div class="timeline-content card">
+                        <h3 class="gold-text">Batabarana</h3>
+                        <p><strong>Time:</strong> 1:30 PM</p>
+                        <p>A sacred beginning to our eternal journey.</p>
+                    </div>
+                </div>
+
+                <!-- Ritual 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-fire"></i></div>
+                    <div class="timeline-content card">
+                        <h3 class="gold-text">Hastagranthi</h3>
+                        <p><strong>Time:</strong> 3:00 AM</p>
+                        <p>The sacred tying of the knot around the holy fire.</p>
+                    </div>
+                </div>
+
+                <!-- Reception -->
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-glass-cheers"></i></div>
+                    <div class="timeline-content card">
+                        <h3 class="gold-text">Reception & Dinner</h3>
+                        <p><strong>Time:</strong> 8:00 PM onwards</p>
+                        <p><strong>Location:</strong> Laxmi Celebration, Laxmi Vihar Main Road,Haridakhandi, Brahampur
+                        </p>
+                        <a href="#map" class="btn gold-btn mt-15" style="margin-top: 15px; font-size: 0.9rem;">View on
+                            Map</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map section-padding" id="map" style="background-color: var(--accent-color);">
+        <div class="container fade-in">
+            <h2 class="section-title">Wedding Venue 📍</h2>
+            <div class="venue-card"
+                style="background: var(--primary-color); border: 2px solid var(--secondary-color); border-radius: 15px; padding: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); text-align: center;">
+                <h3 class="gold-text" style="font-size: 2rem; margin-bottom: 10px;">Laxmi Celebration</h3>
+                <p style="color: var(--accent-color); font-size: 1.1rem; margin-bottom: 25px;">
+                    <i class="fas fa-map-marker-alt" style="color: var(--secondary-color); margin-right: 8px;"></i>
+                    Laxmi Vihar Main Road,Haridakhandi, Brahampur
+                </p>
+
+                <div class="map-container"
+                    style="border-radius: 12px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.3); margin-bottom: 25px;">
+                    <iframe src="https://www.google.com/maps?q=Laxmi+Celebration+Brahampur&output=embed" width="100%"
+                        height="350" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Laxmi+Celebration+Brahampur" target="_blank"
+                    class="btn gold-btn" style="display: inline-block; padding: 12px 30px; font-size: 1.1rem;">
+                    View on Google Maps <i class="fas fa-external-link-alt" style="margin-left: 8px;"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container fade-in">
+            <h2 class="section-title" style="font-family: var(--font-heading);">Memories 💖</h2>
+            <div class="gallery-grid" id="gallery-container">
+                <!-- Images will be loaded here via JavaScript -->
+            </div>
+            <div class="load-more-container" style="text-align: center; margin-top: 30px;">
+                <button id="load-more-btn" class="btn gold-btn">See More 📸</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Message Section -->
+    <section class="family section-padding dark-bg" id="message">
+        <div class="container fade-in text-center">
+            <div class="card glass-effect special-message-card">
+                <div class="floral-top"></div>
+                <h3 class="gold-text mb-20" style="margin-bottom: 20px; font-size: 2rem;">With Best Compliments From
+                </h3>
+                <p class="special-names">
+                    Jitendra, Lipi, Tukuna, Chumki, Papun, Jhumuri, Lipun, Jhili,<br>
+                    Mamali, Papali, Abha, Chiku, Ayushman, Sobha, Sidhi, Kirtika<br>
+                    Nath family near & dear . 💖
+                </p>
+                <div class="floral-bottom"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <h3 class="footer-thanks">We look forward to celebrating with you!</h3>
+            <div class="divider"><i class="fas fa-heart"></i></div>
+            <p>Made with ❤️ for Dharmendra & Manasi</p>
+            <p class="developer-credit">Made by <span class="highlight-text">Jagan (7848823647)</span></p>
+        </div>
+    </footer>
+
+    <script defer src="script.js"></script>
+</body>
+
+</html>
